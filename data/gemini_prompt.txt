@@ -1,0 +1,42 @@
+Write one message for each line below. Each line says what the person wants, where they work, and how they write.
+They are writing to an office that keeps files: spreadsheets, lists, maps.
+
+First, in your head, invent the file they are asking about: its columns, a few names, a few rows. Each message must
+talk about real things in that file, by name. Not "the conditions", "the figures", "the report" or "the list".
+
+WHAT EACH WORD MEANS, AND WORDS YOU MAY NOT USE FOR IT
+look_up   see something that is already written in the file         (not: look up, recorded, find)
+count     how many rows fit                                          (not: count, number of)
+repeats   what appears more than once                                (not: more than once, duplicate, repeated)
+missing   what is in one list but not in the other                   (not: missing, absent)
+days      how long between two things that happened; the dates are in the
+          file, so they don't give both dates themselves                (not: number of days, between the dates)
+area      how big a place is                                         (not: area)
+distance  how far apart two places are                               (not: distance)
+add       the total of numbers already written                       (not: add, sum, calculate the total)
+compare   the gap between two numbers already written, as an amount,
+          percent or share, or which one is bigger                   (not: compare, difference)
+divide    how much for each one, or an average                       (not: divide, calculate the average)
+CLAIM     they already think, heard or plan something, and want to know if they can go ahead with it or say it.
+          The words in brackets are why they ask. They don't ask for a number with it. Say the exact
+          thing they believe, with its names, numbers or reason. It must be something the file could show to be wrong.
+          Not "is it ready?", "has it been checked?" or "can I go ahead?" with nothing behind it.
+          Sometimes the file shows something, and they go further than it does.
+          (not: claim, statement, correct, accurate, support, verify, confirm, conclusion, true)
+
+RULES
+- The person wants exactly the things on the line. Nothing more, nothing less.
+- With two or three things, they ask for each one, joined naturally.
+- "Two sentences" and "long" are how they write. They are not things they ask for.
+- For CLAIM, end it in many ways. At most 3 in the list may use "can I", "can we" or "is that". Some end without any
+  question, only "I'm sending it at noon." or "Just checking before I post it."
+- Write like a person in a hurry on a phone, or chatting with a colleague. Contractions are fine.
+- Don't start with "Could you", "Please" or "I have been" more than 3 times in the whole list.
+- Use codes like AB-12 in at most 8 messages. Other people say names, dates, rooms, streets, products.
+- Don't start with the name of the place or a job title. No two messages start with the same two words.
+- Invent everything. No real cities or data. Nothing about trees, transport, roads, traffic, energy, weather,
+  satellites or city buildings.
+
+OUTPUT: only lines like this, with the number from the list and no labels:
+{"n": 1, "question": "..."}
+
